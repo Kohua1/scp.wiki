@@ -1,0 +1,1 @@
+Generally, safe class subjects can interact with each other without incident or supervision.
